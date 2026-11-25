@@ -1,0 +1,4 @@
+username,full_name,groups,shell
+alice,Alice Johnson,devteam;qa,/bin/bash
+bob,Bob Smith,devteam,
+carol,Carol White,,/bin/sh

@@ -1,0 +1,3 @@
+# Run output: never commit logs or generated passwords
+*.log
+credentials_*.txt
